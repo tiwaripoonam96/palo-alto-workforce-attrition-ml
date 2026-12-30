@@ -11,10 +11,10 @@
 An end-to-end people-analytics project that shows **where** employee attrition is concentrated, **which** workload and career factors drive it, and **which** teams carry the highest retention risk. It ends in a live Streamlit dashboard with a what-if predictor that gives HR specific retention actions.
 
 ## Project Links & Media
-* **Live Interactive Dashboard:** [Launch Streamlit App](https://palo-alto-workforce-attrition-ml-2026.streamlit.app/)
-* **Technical Research Paper:** [Read Project Paper (PDF)](https://docs.google.com/document/d/1jqTrLfSkJs7zv8wqFYZhqfGvGDcQFurebvCdnTm433Q/edit?usp=sharing)
-* **Project Walkthrough Video:** [Watch Explanation Video](https://drive.google.com/file/d/15HeeTo6IhWofKTj-vZflTgGNCPGabrMq/view?usp=sharing)
-* **Internship Experience & Feedback:** [Watch Feedback Video](https://drive.google.com/file/d/1dZ1jPL5P_8IP6xO7YPB4Y4aW4x46wQdc/view?usp=sharing)
+* **Live Interactive Dashboard:** (https://palo-alto-workforce-attrition-ml-2026.streamlit.app/)
+* **Technical Research Paper:** (https://docs.google.com/document/d/1jqTrLfSkJs7zv8wqFYZhqfGvGDcQFurebvCdnTm433Q/edit?usp=sharing)
+* **Project Walkthrough Video:** (https://drive.google.com/file/d/15HeeTo6IhWofKTj-vZflTgGNCPGabrMq/view?usp=sharing)
+* **Internship Experience & Feedback:** (https://drive.google.com/file/d/1dZ1jPL5P_8IP6xO7YPB4Y4aW4x46wQdc/view?usp=sharing)
 ---
 
 ## Project Overview
