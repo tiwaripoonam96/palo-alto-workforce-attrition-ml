@@ -1,0 +1,37 @@
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*~
+tmp/
+temp/
+
+# Secrets (never commit)
+.streamlit/secrets.toml
+.env
+
+# Intentionally NOT ignored, so they deploy with the repo:
+#   outputs/                 charts, metrics and risk summary
+#   attrition_model.pkl      trained pipeline used by app.py
+#   hr_data.csv              lets app.py auto-train if the model file is missing
